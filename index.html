@@ -425,7 +425,7 @@ function welcome(c) {
   const w = L.wall, m = L.m, fy = w.bot + 30, sc = 2.7;
   c.fillStyle = '#0b142440'; c.fillRect(0, 0, LW, LH);
   garland(c, -10, LW + 10, 4, 14); garland(c, w.x0 - 40, w.x1 + 60, w.top - 70, 10);
-  const order = ['Lenka', 'Petr', 'Jirka', 'Mirka', 'Katka', 'Markéta', 'Martin', 'Filip', 'Tobík'], gap = Math.min(86, (LW - 60) / 8), x0 = m - 4 * gap, spots = order.map((n, i) => [n, x0 + i * gap, [0, 6, -4, 8, 12, 2, 9, 0, 5][i]]);
+  const order = ['Lenka', 'Petr', 'Jirka', 'Mirka', 'Katka', 'Markéta', 'Martin', 'Filip', 'Tobík'], gap = Math.min(86, (LW - 90) / 8), x0 = m - 4 * gap, spots = order.map((n, i) => [n, x0 + i * gap, [0, 6, -4, 8, 12, 2, 9, 0, 5][i]]);
   dogLying(c, m + gap / 2, fy + 6, 2.2);
   spots.forEach(([n, x, dy], i) => { const p = who(n), y = fy + dy, bob = Math.sin(t * 2 + i) * 1.2;
     drawPerson(c, x, y - 11 * sc + bob, sc, p, 0);
